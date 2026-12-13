@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Fofrom">
+  <title>Fofrom</title>
+  <rect width="512" height="512" rx="104" fill="#1b221f"/>
+  <path d="M204.1939473066862 369.52 248.32605269331378 142.47999999999996H431.8060526933138L421.222044860765 196.92999999999998H310.672044860765L303.1028756229423 235.86999999999998H398.14287562294226L388.00788630450165 288.01H292.96788630450163L277.1239473066862 369.52Z" fill="#f3c11b"/>
+  <rect x="139.03" y="156.72" width="84" height="26" rx="13.0" fill="#f3c11b" opacity="1"/>
+  <rect x="96.03" y="233.92" width="112" height="26" rx="13.0" fill="#f3c11b" opacity="1"/>
+  <rect x="127.02" y="311.11" width="66" height="26" rx="13.0" fill="#f3c11b" opacity="1"/>
+</svg>
